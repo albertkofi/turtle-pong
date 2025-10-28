@@ -52,7 +52,7 @@ No external dependencies are required — the game runs purely on the built-in *
 
 1. **Clone or download** the repository:
    ```bash
-   git clone https://github.com/albertkofi/TurtlePong.git
+   git clone https://github.com/albertkofi/turtle-pong.git
    cd TurtlePong
    ```
 
